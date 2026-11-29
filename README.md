@@ -5,6 +5,7 @@ Agent skills by Chen. MIT licensed.
 | Skill | What it does |
 |---|---|
 | [`validate-once`](skills/validate-once/SKILL.md) | Stops coding agents from looping through expensive validation. |
+| [`accelerator-networking`](skills/accelerator-networking/SKILL.md) | Reconciles accelerator programs in Twenty and prepares a shortlist of staff and alumni with draft outreach angles for review. |
 
 ## validate-once
 
